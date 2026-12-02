@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/47LinkList` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLinkList`](https://github.com/YuZhangWang/CppLinkList) |
-| 配套博客 | [Link List](https://yuzhang.wang/project-cpp-link-list/) |
+| 配套博客 | [Link List](https://yuzhang.wang/215-cpp-link-list/) |
 
 ## 目录结构
 
@@ -141,7 +141,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Link List](https://yuzhang.wang/project-cpp-link-list/)
+- 博客文章：[Link List](https://yuzhang.wang/215-cpp-link-list/)
 - GitHub 仓库：[CppLinkList](https://github.com/YuZhangWang/CppLinkList)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
